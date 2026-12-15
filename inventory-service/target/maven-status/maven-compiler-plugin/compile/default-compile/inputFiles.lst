@@ -1,0 +1,9 @@
+E:\JavahubProject\ecommerce\product-service\src\main\java\com\javahub\controller\ProductController.java
+E:\JavahubProject\ecommerce\product-service\src\main\java\com\javahub\dto\ProductRequest.java
+E:\JavahubProject\ecommerce\product-service\src\main\java\com\javahub\dto\ProductResponse.java
+E:\JavahubProject\ecommerce\product-service\src\main\java\com\javahub\entity\Product.java
+E:\JavahubProject\ecommerce\product-service\src\main\java\com\javahub\entity\ProductCategory.java
+E:\JavahubProject\ecommerce\product-service\src\main\java\com\javahub\entity\ProductStatus.java
+E:\JavahubProject\ecommerce\product-service\src\main\java\com\javahub\ProductServiceApplication.java
+E:\JavahubProject\ecommerce\product-service\src\main\java\com\javahub\repository\ProductRepository.java
+E:\JavahubProject\ecommerce\product-service\src\main\java\com\javahub\service\ProductService.java
